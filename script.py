@@ -58,7 +58,7 @@ def main():
 			print("run")
 			new_text = ""
 			for url in urls:
-				new_text += do_it() + "\n\n"
+				new_text += do_it(url) + "\n\n"
 
 			#if new_text != last_text:
 			#	text += do_it()
