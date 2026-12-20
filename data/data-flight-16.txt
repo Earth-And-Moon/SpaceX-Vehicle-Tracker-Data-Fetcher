@@ -226,3 +226,439 @@ https://content.spacex.com/cms-assets/starship_tracker_public.json
 
 --
 
+URL = https://sxcontent9668.azureedge.us/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796337.4073396,"time_2":1797796337.4220457,"status_code":-1,"headers":"{}","success":"False","error":"[[quote]<class 'requests.exceptions.ConnectionError'>[quote], '(MaxRetryError(\'HTTPSConnectionPool(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Failed to resolve \\\'sxcontent9668.azureedge.us\\\' ([Errno -2] Name or service not known)[quote]))\'),)', 'HTTPSConnectionPool(host=\'sxcontent9668.azureedge.us\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\'sxcontent9668.azureedge.us\', port=443): Failed to resolve \'sxcontent9668.azureedge.us\' ([Errno -2] Name or service not known)[quote]))']"}
+DATA = <NO DATA>
+END DATA
+
+
+
+URL = https://sxcontent9668.blob.core.usgovcloudapi.net/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796337.4220605,"time_2":1797796337.4726355,"status_code":403,"headers":"{'Content-Length': '246', 'Content-Type': 'application/xml', 'Server': 'Microsoft-HTTPAPI/2.0', 'x-ms-request-id': '47d8cb75-701e-0027-13bb-90adca000000', 'Date': 'Sun, 20 Dec 2026 19:52:16 GMT'}","success":"True","error":"[]"}
+DATA = <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthorizationFailure</Code><Message>This request is not authorized to perform this operation.
+RequestId:47d8cb75-701e-0027-13bb-90adca000000
+Time:2026-12-20T19:52:17.4683317Z</Message></Error>
+END DATA
+
+
+
+URL = https://content.spacex.com/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796337.504777,"time_2":1797796337.555711,"status_code":200,"headers":"{'Date': 'Sun, 20 Dec 2026 19:52:17 GMT', 'Content-Type': 'application/json', 'Content-Length': '2', 'Connection': 'keep-alive', 'Content-MD5': 'mZFLkyvTelC5g8XnyQrpOw==', 'Last-Modified': 'Sun, 26 Jul 2026 02:20:47 GMT', 'Accept-Ranges': 'bytes', 'ETag': '[quote]0x8DEEABC80FADD05[quote]', 'Server': 'cloudflare', 'x-ms-request-id': '48dfe03f-801e-009a-3c4d-7724d7000000', 'x-ms-version': '2014-02-14', 'x-ms-lease-status': 'unlocked', 'x-ms-lease-state': 'available', 'x-ms-blob-type': 'BlockBlob', 'Age': '2796155', 'expires': 'Sun, 20 Dec 2026 20:02:17 GMT', 'Cache-Control': 'public, max-age=600', 'cf-cache-status': 'HIT', 'Access-Control-Allow-Origin': '*', 'Content-Security-Policy': [quote]connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;[quote], 'CF-RAY': 'a6d12fc5aecb50a5-IAD'}","success":"True","error":"[]"}
+DATA = {}
+END DATA
+
+
+
+
+
+--
+
+URL = https://sxcontent9668.azureedge.us/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796346.5563717,"time_2":1797796346.5585124,"status_code":-1,"headers":"{}","success":"False","error":"[[quote]<class 'requests.exceptions.ConnectionError'>[quote], '(MaxRetryError(\'HTTPSConnectionPool(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Failed to resolve \\\'sxcontent9668.azureedge.us\\\' ([Errno -2] Name or service not known)[quote]))\'),)', 'HTTPSConnectionPool(host=\'sxcontent9668.azureedge.us\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\'sxcontent9668.azureedge.us\', port=443): Failed to resolve \'sxcontent9668.azureedge.us\' ([Errno -2] Name or service not known)[quote]))']"}
+DATA = <NO DATA>
+END DATA
+
+
+
+URL = https://sxcontent9668.blob.core.usgovcloudapi.net/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796346.5585275,"time_2":1797796346.595028,"status_code":403,"headers":"{'Content-Length': '246', 'Content-Type': 'application/xml', 'Server': 'Microsoft-HTTPAPI/2.0', 'x-ms-request-id': '7d6632b6-c01e-007f-0bbb-907595000000', 'Date': 'Sun, 20 Dec 2026 19:52:25 GMT'}","success":"True","error":"[]"}
+DATA = <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthorizationFailure</Code><Message>This request is not authorized to perform this operation.
+RequestId:7d6632b6-c01e-007f-0bbb-907595000000
+Time:2026-12-20T19:52:26.5904715Z</Message></Error>
+END DATA
+
+
+
+URL = https://content.spacex.com/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796346.5956898,"time_2":1797796346.6167836,"status_code":200,"headers":"{'Date': 'Sun, 20 Dec 2026 19:52:26 GMT', 'Content-Type': 'application/json', 'Content-Length': '2', 'Connection': 'keep-alive', 'Content-MD5': 'mZFLkyvTelC5g8XnyQrpOw==', 'Last-Modified': 'Sun, 26 Jul 2026 02:20:47 GMT', 'Accept-Ranges': 'bytes', 'ETag': '[quote]0x8DEEABC80FADD05[quote]', 'Server': 'cloudflare', 'x-ms-request-id': '48dfe03f-801e-009a-3c4d-7724d7000000', 'x-ms-version': '2014-02-14', 'x-ms-lease-status': 'unlocked', 'x-ms-lease-state': 'available', 'x-ms-blob-type': 'BlockBlob', 'Age': '2796164', 'expires': 'Sun, 20 Dec 2026 20:02:26 GMT', 'Cache-Control': 'public, max-age=600', 'cf-cache-status': 'HIT', 'Access-Control-Allow-Origin': '*', 'Content-Security-Policy': [quote]connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;[quote], 'CF-RAY': 'a6d12ffe4c852b43-IAD'}","success":"True","error":"[]"}
+DATA = {}
+END DATA
+
+
+
+
+
+--
+
+URL = https://sxcontent9668.azureedge.us/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796355.6173265,"time_2":1797796355.6200194,"status_code":-1,"headers":"{}","success":"False","error":"[[quote]<class 'requests.exceptions.ConnectionError'>[quote], '(MaxRetryError(\'HTTPSConnectionPool(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Failed to resolve \\\'sxcontent9668.azureedge.us\\\' ([Errno -2] Name or service not known)[quote]))\'),)', 'HTTPSConnectionPool(host=\'sxcontent9668.azureedge.us\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\'sxcontent9668.azureedge.us\', port=443): Failed to resolve \'sxcontent9668.azureedge.us\' ([Errno -2] Name or service not known)[quote]))']"}
+DATA = <NO DATA>
+END DATA
+
+
+
+URL = https://sxcontent9668.blob.core.usgovcloudapi.net/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796355.6200366,"time_2":1797796355.660015,"status_code":403,"headers":"{'Content-Length': '246', 'Content-Type': 'application/xml', 'Server': 'Microsoft-HTTPAPI/2.0', 'x-ms-request-id': 'd53dbaeb-e01e-0078-7dbb-9019f6000000', 'Date': 'Sun, 20 Dec 2026 19:52:35 GMT'}","success":"True","error":"[]"}
+DATA = <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthorizationFailure</Code><Message>This request is not authorized to perform this operation.
+RequestId:d53dbaeb-e01e-0078-7dbb-9019f6000000
+Time:2026-12-20T19:52:35.6551282Z</Message></Error>
+END DATA
+
+
+
+URL = https://content.spacex.com/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796355.660683,"time_2":1797796355.689925,"status_code":200,"headers":"{'Date': 'Sun, 20 Dec 2026 19:52:35 GMT', 'Content-Type': 'application/json', 'Content-Length': '2', 'Connection': 'keep-alive', 'Content-MD5': 'mZFLkyvTelC5g8XnyQrpOw==', 'Last-Modified': 'Sun, 26 Jul 2026 02:20:47 GMT', 'Accept-Ranges': 'bytes', 'ETag': '[quote]0x8DEEABC80FADD05[quote]', 'Server': 'cloudflare', 'x-ms-request-id': '48dfe03f-801e-009a-3c4d-7724d7000000', 'x-ms-version': '2014-02-14', 'x-ms-lease-status': 'unlocked', 'x-ms-lease-state': 'available', 'x-ms-blob-type': 'BlockBlob', 'Age': '2796173', 'expires': 'Sun, 20 Dec 2026 20:02:35 GMT', 'Cache-Control': 'public, max-age=600', 'cf-cache-status': 'HIT', 'Access-Control-Allow-Origin': '*', 'Content-Security-Policy': [quote]connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;[quote], 'CF-RAY': 'a6d13036f972c56b-IAD'}","success":"True","error":"[]"}
+DATA = {}
+END DATA
+
+
+
+
+
+--
+
+URL = https://sxcontent9668.azureedge.us/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796364.6904924,"time_2":1797796364.6979575,"status_code":-1,"headers":"{}","success":"False","error":"[[quote]<class 'requests.exceptions.ConnectionError'>[quote], '(MaxRetryError(\'HTTPSConnectionPool(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Failed to resolve \\\'sxcontent9668.azureedge.us\\\' ([Errno -2] Name or service not known)[quote]))\'),)', 'HTTPSConnectionPool(host=\'sxcontent9668.azureedge.us\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\'sxcontent9668.azureedge.us\', port=443): Failed to resolve \'sxcontent9668.azureedge.us\' ([Errno -2] Name or service not known)[quote]))']"}
+DATA = <NO DATA>
+END DATA
+
+
+
+URL = https://sxcontent9668.blob.core.usgovcloudapi.net/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796364.6979675,"time_2":1797796364.736673,"status_code":403,"headers":"{'Content-Length': '246', 'Content-Type': 'application/xml', 'Server': 'Microsoft-HTTPAPI/2.0', 'x-ms-request-id': '1e9c0124-c01e-0040-3bbb-90bd36000000', 'Date': 'Sun, 20 Dec 2026 19:52:43 GMT'}","success":"True","error":"[]"}
+DATA = <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthorizationFailure</Code><Message>This request is not authorized to perform this operation.
+RequestId:1e9c0124-c01e-0040-3bbb-90bd36000000
+Time:2026-12-20T19:52:44.7318425Z</Message></Error>
+END DATA
+
+
+
+URL = https://content.spacex.com/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796364.7373059,"time_2":1797796364.7576845,"status_code":200,"headers":"{'Date': 'Sun, 20 Dec 2026 19:52:44 GMT', 'Content-Type': 'application/json', 'Content-Length': '2', 'Connection': 'keep-alive', 'Content-MD5': 'mZFLkyvTelC5g8XnyQrpOw==', 'Last-Modified': 'Sun, 26 Jul 2026 02:20:47 GMT', 'Accept-Ranges': 'bytes', 'ETag': '[quote]0x8DEEABC80FADD05[quote]', 'Server': 'cloudflare', 'x-ms-request-id': '48dfe03f-801e-009a-3c4d-7724d7000000', 'x-ms-version': '2014-02-14', 'x-ms-lease-status': 'unlocked', 'x-ms-lease-state': 'available', 'x-ms-blob-type': 'BlockBlob', 'Age': '2796182', 'expires': 'Sun, 20 Dec 2026 20:02:44 GMT', 'Cache-Control': 'public, max-age=600', 'cf-cache-status': 'HIT', 'Access-Control-Allow-Origin': '*', 'Content-Security-Policy': [quote]connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;[quote], 'CF-RAY': 'a6d1306fb99b8b73-IAD'}","success":"True","error":"[]"}
+DATA = {}
+END DATA
+
+
+
+
+
+--
+
+
+URL = https://sxcontent9668.azureedge.us/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796373.7584522,"time_2":1797796373.760404,"status_code":-1,"headers":"{}","success":"False","error":"[[quote]<class 'requests.exceptions.ConnectionError'>[quote], '(MaxRetryError(\'HTTPSConnectionPool(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Failed to resolve \\\'sxcontent9668.azureedge.us\\\' ([Errno -2] Name or service not known)[quote]))\'),)', 'HTTPSConnectionPool(host=\'sxcontent9668.azureedge.us\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\'sxcontent9668.azureedge.us\', port=443): Failed to resolve \'sxcontent9668.azureedge.us\' ([Errno -2] Name or service not known)[quote]))']"}
+DATA = <NO DATA>
+END DATA
+
+
+
+URL = https://sxcontent9668.blob.core.usgovcloudapi.net/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796373.7604156,"time_2":1797796373.7986498,"status_code":403,"headers":"{'Content-Length': '246', 'Content-Type': 'application/xml', 'Server': 'Microsoft-HTTPAPI/2.0', 'x-ms-request-id': 'd8b49f7a-901e-0096-48bb-90b3df000000', 'Date': 'Sun, 20 Dec 2026 19:52:53 GMT'}","success":"True","error":"[]"}
+DATA = <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthorizationFailure</Code><Message>This request is not authorized to perform this operation.
+RequestId:d8b49f7a-901e-0096-48bb-90b3df000000
+Time:2026-12-20T19:52:53.7942096Z</Message></Error>
+END DATA
+
+
+
+URL = https://content.spacex.com/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796373.79933,"time_2":1797796373.8207426,"status_code":200,"headers":"{'Date': 'Sun, 20 Dec 2026 19:52:53 GMT', 'Content-Type': 'application/json', 'Content-Length': '2', 'Connection': 'keep-alive', 'Content-MD5': 'mZFLkyvTelC5g8XnyQrpOw==', 'Last-Modified': 'Sun, 26 Jul 2026 02:20:47 GMT', 'Accept-Ranges': 'bytes', 'ETag': '[quote]0x8DEEABC80FADD05[quote]', 'Server': 'cloudflare', 'x-ms-request-id': '48dfe03f-801e-009a-3c4d-7724d7000000', 'x-ms-version': '2014-02-14', 'x-ms-lease-status': 'unlocked', 'x-ms-lease-state': 'available', 'x-ms-blob-type': 'BlockBlob', 'Age': '2796191', 'expires': 'Sun, 20 Dec 2026 20:02:53 GMT', 'Cache-Control': 'public, max-age=600', 'cf-cache-status': 'HIT', 'Access-Control-Allow-Origin': '*', 'Content-Security-Policy': [quote]connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;[quote], 'CF-RAY': 'a6d130a85d2f8982-IAD'}","success":"True","error":"[]"}
+DATA = {}
+END DATA
+
+
+
+
+
+--
+
+URL = https://sxcontent9668.azureedge.us/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796382.8212442,"time_2":1797796382.8240333,"status_code":-1,"headers":"{}","success":"False","error":"[[quote]<class 'requests.exceptions.ConnectionError'>[quote], '(MaxRetryError(\'HTTPSConnectionPool(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Failed to resolve \\\'sxcontent9668.azureedge.us\\\' ([Errno -2] Name or service not known)[quote]))\'),)', 'HTTPSConnectionPool(host=\'sxcontent9668.azureedge.us\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\'sxcontent9668.azureedge.us\', port=443): Failed to resolve \'sxcontent9668.azureedge.us\' ([Errno -2] Name or service not known)[quote]))']"}
+DATA = <NO DATA>
+END DATA
+
+
+
+URL = https://sxcontent9668.blob.core.usgovcloudapi.net/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796382.8240445,"time_2":1797796382.8585017,"status_code":403,"headers":"{'Content-Length': '246', 'Content-Type': 'application/xml', 'Server': 'Microsoft-HTTPAPI/2.0', 'x-ms-request-id': '8070ce46-201e-00f1-27bb-90a323000000', 'Date': 'Sun, 20 Dec 2026 19:53:02 GMT'}","success":"True","error":"[]"}
+DATA = <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthorizationFailure</Code><Message>This request is not authorized to perform this operation.
+RequestId:8070ce46-201e-00f1-27bb-90a323000000
+Time:2026-12-20T19:53:02.8545238Z</Message></Error>
+END DATA
+
+
+
+URL = https://content.spacex.com/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796382.8591452,"time_2":1797796382.8910406,"status_code":200,"headers":"{'Date': 'Sun, 20 Dec 2026 19:53:02 GMT', 'Content-Type': 'application/json', 'Content-Length': '2', 'Connection': 'keep-alive', 'Content-MD5': 'mZFLkyvTelC5g8XnyQrpOw==', 'Last-Modified': 'Sun, 26 Jul 2026 02:20:47 GMT', 'Accept-Ranges': 'bytes', 'ETag': '[quote]0x8DEEABC80FADD05[quote]', 'Server': 'cloudflare', 'x-ms-request-id': '48dfe03f-801e-009a-3c4d-7724d7000000', 'x-ms-version': '2014-02-14', 'x-ms-lease-status': 'unlocked', 'x-ms-lease-state': 'available', 'x-ms-blob-type': 'BlockBlob', 'Age': '2796200', 'expires': 'Sun, 20 Dec 2026 20:03:02 GMT', 'Cache-Control': 'public, max-age=600', 'cf-cache-status': 'HIT', 'Access-Control-Allow-Origin': '*', 'Content-Security-Policy': [quote]connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;[quote], 'CF-RAY': 'a6d130e0fbea062e-IAD'}","success":"True","error":"[]"}
+DATA = {}
+END DATA
+
+
+
+
+
+--
+
+URL = https://sxcontent9668.azureedge.us/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796391.891613,"time_2":1797796391.8936532,"status_code":-1,"headers":"{}","success":"False","error":"[[quote]<class 'requests.exceptions.ConnectionError'>[quote], '(MaxRetryError(\'HTTPSConnectionPool(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Failed to resolve \\\'sxcontent9668.azureedge.us\\\' ([Errno -2] Name or service not known)[quote]))\'),)', 'HTTPSConnectionPool(host=\'sxcontent9668.azureedge.us\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\'sxcontent9668.azureedge.us\', port=443): Failed to resolve \'sxcontent9668.azureedge.us\' ([Errno -2] Name or service not known)[quote]))']"}
+DATA = <NO DATA>
+END DATA
+
+
+
+URL = https://sxcontent9668.blob.core.usgovcloudapi.net/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796391.8936644,"time_2":1797796391.9309075,"status_code":403,"headers":"{'Content-Length': '246', 'Content-Type': 'application/xml', 'Server': 'Microsoft-HTTPAPI/2.0', 'x-ms-request-id': '77de8b4d-101e-00d5-04bb-905583000000', 'Date': 'Sun, 20 Dec 2026 19:53:11 GMT'}","success":"True","error":"[]"}
+DATA = <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthorizationFailure</Code><Message>This request is not authorized to perform this operation.
+RequestId:77de8b4d-101e-00d5-04bb-905583000000
+Time:2026-12-20T19:53:11.9265511Z</Message></Error>
+END DATA
+
+
+
+URL = https://content.spacex.com/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796391.9315557,"time_2":1797796391.9530587,"status_code":200,"headers":"{'Date': 'Sun, 20 Dec 2026 19:53:11 GMT', 'Content-Type': 'application/json', 'Content-Length': '2', 'Connection': 'keep-alive', 'Content-MD5': 'mZFLkyvTelC5g8XnyQrpOw==', 'Last-Modified': 'Sun, 26 Jul 2026 02:20:47 GMT', 'Accept-Ranges': 'bytes', 'ETag': '[quote]0x8DEEABC80FADD05[quote]', 'Server': 'cloudflare', 'x-ms-request-id': '48dfe03f-801e-009a-3c4d-7724d7000000', 'x-ms-version': '2014-02-14', 'x-ms-lease-status': 'unlocked', 'x-ms-lease-state': 'available', 'x-ms-blob-type': 'BlockBlob', 'Age': '2796209', 'expires': 'Sun, 20 Dec 2026 20:03:11 GMT', 'Cache-Control': 'public, max-age=600', 'cf-cache-status': 'HIT', 'Access-Control-Allow-Origin': '*', 'Content-Security-Policy': [quote]connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;[quote], 'CF-RAY': 'a6d13119a96605a9-IAD'}","success":"True","error":"[]"}
+DATA = {}
+END DATA
+
+
+
+
+
+--
+
+URL = https://sxcontent9668.azureedge.us/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796400.9536068,"time_2":1797796400.95664,"status_code":-1,"headers":"{}","success":"False","error":"[[quote]<class 'requests.exceptions.ConnectionError'>[quote], '(MaxRetryError(\'HTTPSConnectionPool(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Failed to resolve \\\'sxcontent9668.azureedge.us\\\' ([Errno -2] Name or service not known)[quote]))\'),)', 'HTTPSConnectionPool(host=\'sxcontent9668.azureedge.us\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\'sxcontent9668.azureedge.us\', port=443): Failed to resolve \'sxcontent9668.azureedge.us\' ([Errno -2] Name or service not known)[quote]))']"}
+DATA = <NO DATA>
+END DATA
+
+
+
+URL = https://sxcontent9668.blob.core.usgovcloudapi.net/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796400.9566512,"time_2":1797796401.01094,"status_code":403,"headers":"{'Content-Length': '246', 'Content-Type': 'application/xml', 'Server': 'Microsoft-HTTPAPI/2.0', 'x-ms-request-id': 'bcf40772-401e-0013-64bb-909e02000000', 'Date': 'Sun, 20 Dec 2026 19:53:20 GMT'}","success":"True","error":"[]"}
+DATA = <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthorizationFailure</Code><Message>This request is not authorized to perform this operation.
+RequestId:bcf40772-401e-0013-64bb-909e02000000
+Time:2026-12-20T19:53:21.0130134Z</Message></Error>
+END DATA
+
+
+
+URL = https://content.spacex.com/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796401.0115993,"time_2":1797796401.0358403,"status_code":200,"headers":"{'Date': 'Sun, 20 Dec 2026 19:53:21 GMT', 'Content-Type': 'application/json', 'Content-Length': '2', 'Connection': 'keep-alive', 'Content-MD5': 'mZFLkyvTelC5g8XnyQrpOw==', 'Last-Modified': 'Sun, 26 Jul 2026 02:20:47 GMT', 'Accept-Ranges': 'bytes', 'ETag': '[quote]0x8DEEABC80FADD05[quote]', 'Server': 'cloudflare', 'x-ms-request-id': '48dfe03f-801e-009a-3c4d-7724d7000000', 'x-ms-version': '2014-02-14', 'x-ms-lease-status': 'unlocked', 'x-ms-lease-state': 'available', 'x-ms-blob-type': 'BlockBlob', 'Age': '2796218', 'expires': 'Sun, 20 Dec 2026 20:03:21 GMT', 'Cache-Control': 'public, max-age=600', 'cf-cache-status': 'HIT', 'Access-Control-Allow-Origin': '*', 'Content-Security-Policy': [quote]connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;[quote], 'CF-RAY': 'a6d1315269e6290e-IAD'}","success":"True","error":"[]"}
+DATA = {}
+END DATA
+
+
+
+
+
+--
+
+
+URL = https://sxcontent9668.azureedge.us/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796410.0366426,"time_2":1797796410.038661,"status_code":-1,"headers":"{}","success":"False","error":"[[quote]<class 'requests.exceptions.ConnectionError'>[quote], '(MaxRetryError(\'HTTPSConnectionPool(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Failed to resolve \\\'sxcontent9668.azureedge.us\\\' ([Errno -2] Name or service not known)[quote]))\'),)', 'HTTPSConnectionPool(host=\'sxcontent9668.azureedge.us\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\'sxcontent9668.azureedge.us\', port=443): Failed to resolve \'sxcontent9668.azureedge.us\' ([Errno -2] Name or service not known)[quote]))']"}
+DATA = <NO DATA>
+END DATA
+
+
+
+URL = https://sxcontent9668.blob.core.usgovcloudapi.net/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796410.038672,"time_2":1797796410.0751467,"status_code":403,"headers":"{'Content-Length': '246', 'Content-Type': 'application/xml', 'Server': 'Microsoft-HTTPAPI/2.0', 'x-ms-request-id': '72df05f7-a01e-000b-6cbb-904165000000', 'Date': 'Sun, 20 Dec 2026 19:53:29 GMT'}","success":"True","error":"[]"}
+DATA = <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthorizationFailure</Code><Message>This request is not authorized to perform this operation.
+RequestId:72df05f7-a01e-000b-6cbb-904165000000
+Time:2026-12-20T19:53:30.0709311Z</Message></Error>
+END DATA
+
+
+
+URL = https://content.spacex.com/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796410.0757709,"time_2":1797796410.0995271,"status_code":200,"headers":"{'Date': 'Sun, 20 Dec 2026 19:53:30 GMT', 'Content-Type': 'application/json', 'Content-Length': '2', 'Connection': 'keep-alive', 'Content-MD5': 'mZFLkyvTelC5g8XnyQrpOw==', 'Last-Modified': 'Sun, 26 Jul 2026 02:20:47 GMT', 'Accept-Ranges': 'bytes', 'ETag': '[quote]0x8DEEABC80FADD05[quote]', 'Server': 'cloudflare', 'x-ms-request-id': '48dfe03f-801e-009a-3c4d-7724d7000000', 'x-ms-version': '2014-02-14', 'x-ms-lease-status': 'unlocked', 'x-ms-lease-state': 'available', 'x-ms-blob-type': 'BlockBlob', 'Age': '2796227', 'expires': 'Sun, 20 Dec 2026 20:03:30 GMT', 'Cache-Control': 'public, max-age=600', 'cf-cache-status': 'HIT', 'Access-Control-Allow-Origin': '*', 'Content-Security-Policy': [quote]connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;[quote], 'CF-RAY': 'a6d1318b199281b8-IAD'}","success":"True","error":"[]"}
+DATA = {}
+END DATA
+
+
+
+
+
+--
+
+URL = https://sxcontent9668.azureedge.us/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796419.1000683,"time_2":1797796419.1019151,"status_code":-1,"headers":"{}","success":"False","error":"[[quote]<class 'requests.exceptions.ConnectionError'>[quote], '(MaxRetryError(\'HTTPSConnectionPool(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Failed to resolve \\\'sxcontent9668.azureedge.us\\\' ([Errno -2] Name or service not known)[quote]))\'),)', 'HTTPSConnectionPool(host=\'sxcontent9668.azureedge.us\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\'sxcontent9668.azureedge.us\', port=443): Failed to resolve \'sxcontent9668.azureedge.us\' ([Errno -2] Name or service not known)[quote]))']"}
+DATA = <NO DATA>
+END DATA
+
+
+
+URL = https://sxcontent9668.blob.core.usgovcloudapi.net/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796419.1019275,"time_2":1797796419.1388464,"status_code":403,"headers":"{'Content-Length': '246', 'Content-Type': 'application/xml', 'Server': 'Microsoft-HTTPAPI/2.0', 'x-ms-request-id': '88a3d322-d01e-0073-46bb-90e29d000000', 'Date': 'Sun, 20 Dec 2026 19:53:38 GMT'}","success":"True","error":"[]"}
+DATA = <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthorizationFailure</Code><Message>This request is not authorized to perform this operation.
+RequestId:88a3d322-d01e-0073-46bb-90e29d000000
+Time:2026-12-20T19:53:39.1339279Z</Message></Error>
+END DATA
+
+
+
+URL = https://content.spacex.com/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796419.1394815,"time_2":1797796419.1671443,"status_code":200,"headers":"{'Date': 'Sun, 20 Dec 2026 19:53:39 GMT', 'Content-Type': 'application/json', 'Content-Length': '2', 'Connection': 'keep-alive', 'Content-MD5': 'mZFLkyvTelC5g8XnyQrpOw==', 'Last-Modified': 'Sun, 26 Jul 2026 02:20:47 GMT', 'Accept-Ranges': 'bytes', 'ETag': '[quote]0x8DEEABC80FADD05[quote]', 'Server': 'cloudflare', 'x-ms-request-id': '48dfe03f-801e-009a-3c4d-7724d7000000', 'x-ms-version': '2014-02-14', 'x-ms-lease-status': 'unlocked', 'x-ms-lease-state': 'available', 'x-ms-blob-type': 'BlockBlob', 'Age': '2796236', 'expires': 'Sun, 20 Dec 2026 20:03:39 GMT', 'Cache-Control': 'public, max-age=600', 'cf-cache-status': 'HIT', 'Access-Control-Allow-Origin': '*', 'Content-Security-Policy': [quote]connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;[quote], 'CF-RAY': 'a6d131c3b88b0a52-IAD'}","success":"True","error":"[]"}
+DATA = {}
+END DATA
+
+
+
+
+
+--
+
+URL = https://sxcontent9668.azureedge.us/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796428.1677072,"time_2":1797796428.1705065,"status_code":-1,"headers":"{}","success":"False","error":"[[quote]<class 'requests.exceptions.ConnectionError'>[quote], '(MaxRetryError(\'HTTPSConnectionPool(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Failed to resolve \\\'sxcontent9668.azureedge.us\\\' ([Errno -2] Name or service not known)[quote]))\'),)', 'HTTPSConnectionPool(host=\'sxcontent9668.azureedge.us\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\'sxcontent9668.azureedge.us\', port=443): Failed to resolve \'sxcontent9668.azureedge.us\' ([Errno -2] Name or service not known)[quote]))']"}
+DATA = <NO DATA>
+END DATA
+
+
+
+URL = https://sxcontent9668.blob.core.usgovcloudapi.net/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796428.1705213,"time_2":1797796428.207495,"status_code":403,"headers":"{'Content-Length': '246', 'Content-Type': 'application/xml', 'Server': 'Microsoft-HTTPAPI/2.0', 'x-ms-request-id': '821f537e-001e-004f-77bb-90cb5a000000', 'Date': 'Sun, 20 Dec 2026 19:53:47 GMT'}","success":"True","error":"[]"}
+DATA = <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthorizationFailure</Code><Message>This request is not authorized to perform this operation.
+RequestId:821f537e-001e-004f-77bb-90cb5a000000
+Time:2026-12-20T19:53:48.2034948Z</Message></Error>
+END DATA
+
+
+
+URL = https://content.spacex.com/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796428.2080965,"time_2":1797796428.2289853,"status_code":200,"headers":"{'Date': 'Sun, 20 Dec 2026 19:53:48 GMT', 'Content-Type': 'application/json', 'Content-Length': '2', 'Connection': 'keep-alive', 'Content-MD5': 'mZFLkyvTelC5g8XnyQrpOw==', 'Last-Modified': 'Sun, 26 Jul 2026 02:20:47 GMT', 'Accept-Ranges': 'bytes', 'ETag': '[quote]0x8DEEABC80FADD05[quote]', 'Server': 'cloudflare', 'x-ms-request-id': '48dfe03f-801e-009a-3c4d-7724d7000000', 'x-ms-version': '2014-02-14', 'x-ms-lease-status': 'unlocked', 'x-ms-lease-state': 'available', 'x-ms-blob-type': 'BlockBlob', 'Age': '2796245', 'expires': 'Sun, 20 Dec 2026 20:03:48 GMT', 'Cache-Control': 'public, max-age=600', 'cf-cache-status': 'HIT', 'Access-Control-Allow-Origin': '*', 'Content-Security-Policy': [quote]connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;[quote], 'CF-RAY': 'a6d131fc6a6fcbe6-IAD'}","success":"True","error":"[]"}
+DATA = {}
+END DATA
+
+
+
+
+
+--
+
+URL = https://sxcontent9668.azureedge.us/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796437.229566,"time_2":1797796437.2313802,"status_code":-1,"headers":"{}","success":"False","error":"[[quote]<class 'requests.exceptions.ConnectionError'>[quote], '(MaxRetryError(\'HTTPSConnectionPool(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Failed to resolve \\\'sxcontent9668.azureedge.us\\\' ([Errno -2] Name or service not known)[quote]))\'),)', 'HTTPSConnectionPool(host=\'sxcontent9668.azureedge.us\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\'sxcontent9668.azureedge.us\', port=443): Failed to resolve \'sxcontent9668.azureedge.us\' ([Errno -2] Name or service not known)[quote]))']"}
+DATA = <NO DATA>
+END DATA
+
+
+
+URL = https://sxcontent9668.blob.core.usgovcloudapi.net/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796437.2313907,"time_2":1797796437.2721653,"status_code":403,"headers":"{'Content-Length': '246', 'Content-Type': 'application/xml', 'Server': 'Microsoft-HTTPAPI/2.0', 'x-ms-request-id': '281cc56b-f01e-00bf-2fbb-908dab000000', 'Date': 'Sun, 20 Dec 2026 19:53:57 GMT'}","success":"True","error":"[]"}
+DATA = <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthorizationFailure</Code><Message>This request is not authorized to perform this operation.
+RequestId:281cc56b-f01e-00bf-2fbb-908dab000000
+Time:2026-12-20T19:53:57.2659517Z</Message></Error>
+END DATA
+
+
+
+URL = https://content.spacex.com/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796437.272787,"time_2":1797796437.2959514,"status_code":200,"headers":"{'Date': 'Sun, 20 Dec 2026 19:53:57 GMT', 'Content-Type': 'application/json', 'Content-Length': '2', 'Connection': 'keep-alive', 'Content-MD5': 'mZFLkyvTelC5g8XnyQrpOw==', 'Last-Modified': 'Sun, 26 Jul 2026 02:20:47 GMT', 'Accept-Ranges': 'bytes', 'ETag': '[quote]0x8DEEABC80FADD05[quote]', 'Server': 'cloudflare', 'x-ms-request-id': '48dfe03f-801e-009a-3c4d-7724d7000000', 'x-ms-version': '2014-02-14', 'x-ms-lease-status': 'unlocked', 'x-ms-lease-state': 'available', 'x-ms-blob-type': 'BlockBlob', 'Age': '2796254', 'expires': 'Sun, 20 Dec 2026 20:03:57 GMT', 'Cache-Control': 'public, max-age=600', 'cf-cache-status': 'HIT', 'Access-Control-Allow-Origin': '*', 'Content-Security-Policy': [quote]connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;[quote], 'CF-RAY': 'a6d132350ca625f7-IAD'}","success":"True","error":"[]"}
+DATA = {}
+END DATA
+
+
+
+
+
+--
+
+
+URL = https://sxcontent9668.azureedge.us/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796446.2966764,"time_2":1797796446.2996485,"status_code":-1,"headers":"{}","success":"False","error":"[[quote]<class 'requests.exceptions.ConnectionError'>[quote], '(MaxRetryError(\'HTTPSConnectionPool(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Failed to resolve \\\'sxcontent9668.azureedge.us\\\' ([Errno -2] Name or service not known)[quote]))\'),)', 'HTTPSConnectionPool(host=\'sxcontent9668.azureedge.us\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\'sxcontent9668.azureedge.us\', port=443): Failed to resolve \'sxcontent9668.azureedge.us\' ([Errno -2] Name or service not known)[quote]))']"}
+DATA = <NO DATA>
+END DATA
+
+
+
+URL = https://sxcontent9668.blob.core.usgovcloudapi.net/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796446.2996602,"time_2":1797796446.3362129,"status_code":403,"headers":"{'Content-Length': '246', 'Content-Type': 'application/xml', 'Server': 'Microsoft-HTTPAPI/2.0', 'x-ms-request-id': 'ed1f022a-d01e-00f5-4cbb-902e24000000', 'Date': 'Sun, 20 Dec 2026 19:54:05 GMT'}","success":"True","error":"[]"}
+DATA = <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthorizationFailure</Code><Message>This request is not authorized to perform this operation.
+RequestId:ed1f022a-d01e-00f5-4cbb-902e24000000
+Time:2026-12-20T19:54:06.3528893Z</Message></Error>
+END DATA
+
+
+
+URL = https://content.spacex.com/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796446.3368685,"time_2":1797796446.3591418,"status_code":200,"headers":"{'Date': 'Sun, 20 Dec 2026 19:54:06 GMT', 'Content-Type': 'application/json', 'Content-Length': '2', 'Connection': 'keep-alive', 'Content-MD5': 'mZFLkyvTelC5g8XnyQrpOw==', 'Last-Modified': 'Sun, 26 Jul 2026 02:20:47 GMT', 'Accept-Ranges': 'bytes', 'ETag': '[quote]0x8DEEABC80FADD05[quote]', 'Server': 'cloudflare', 'x-ms-request-id': '48dfe03f-801e-009a-3c4d-7724d7000000', 'x-ms-version': '2014-02-14', 'x-ms-lease-status': 'unlocked', 'x-ms-lease-state': 'available', 'x-ms-blob-type': 'BlockBlob', 'Age': '2796264', 'expires': 'Sun, 20 Dec 2026 20:04:06 GMT', 'Cache-Control': 'public, max-age=600', 'cf-cache-status': 'HIT', 'Access-Control-Allow-Origin': '*', 'Content-Security-Policy': [quote]connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;[quote], 'CF-RAY': 'a6d1326dae53c4c2-IAD'}","success":"True","error":"[]"}
+DATA = {}
+END DATA
+
+
+
+
+
+--
+
+URL = https://sxcontent9668.azureedge.us/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796455.359682,"time_2":1797796455.361631,"status_code":-1,"headers":"{}","success":"False","error":"[[quote]<class 'requests.exceptions.ConnectionError'>[quote], '(MaxRetryError(\'HTTPSConnectionPool(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Failed to resolve \\\'sxcontent9668.azureedge.us\\\' ([Errno -2] Name or service not known)[quote]))\'),)', 'HTTPSConnectionPool(host=\'sxcontent9668.azureedge.us\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\'sxcontent9668.azureedge.us\', port=443): Failed to resolve \'sxcontent9668.azureedge.us\' ([Errno -2] Name or service not known)[quote]))']"}
+DATA = <NO DATA>
+END DATA
+
+
+
+URL = https://sxcontent9668.blob.core.usgovcloudapi.net/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796455.3616414,"time_2":1797796455.401053,"status_code":403,"headers":"{'Content-Length': '246', 'Content-Type': 'application/xml', 'Server': 'Microsoft-HTTPAPI/2.0', 'x-ms-request-id': 'a8e4f8e7-701e-0045-0fbb-906fed000000', 'Date': 'Sun, 20 Dec 2026 19:54:14 GMT'}","success":"True","error":"[]"}
+DATA = <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthorizationFailure</Code><Message>This request is not authorized to perform this operation.
+RequestId:a8e4f8e7-701e-0045-0fbb-906fed000000
+Time:2026-12-20T19:54:15.3948189Z</Message></Error>
+END DATA
+
+
+
+URL = https://content.spacex.com/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796455.4017127,"time_2":1797796455.427253,"status_code":200,"headers":"{'Date': 'Sun, 20 Dec 2026 19:54:15 GMT', 'Content-Type': 'application/json', 'Content-Length': '2', 'Connection': 'keep-alive', 'Content-MD5': 'mZFLkyvTelC5g8XnyQrpOw==', 'Last-Modified': 'Sun, 26 Jul 2026 02:20:47 GMT', 'Accept-Ranges': 'bytes', 'ETag': '[quote]0x8DEEABC80FADD05[quote]', 'Server': 'cloudflare', 'x-ms-request-id': '48dfe03f-801e-009a-3c4d-7724d7000000', 'x-ms-version': '2014-02-14', 'x-ms-lease-status': 'unlocked', 'x-ms-lease-state': 'available', 'x-ms-blob-type': 'BlockBlob', 'Age': '2796273', 'expires': 'Sun, 20 Dec 2026 20:04:15 GMT', 'Cache-Control': 'public, max-age=600', 'cf-cache-status': 'HIT', 'Access-Control-Allow-Origin': '*', 'Content-Security-Policy': [quote]connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;[quote], 'CF-RAY': 'a6d132a658d105af-IAD'}","success":"True","error":"[]"}
+DATA = {}
+END DATA
+
+
+
+
+
+--
+
+URL = https://sxcontent9668.azureedge.us/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796464.4277995,"time_2":1797796464.4296036,"status_code":-1,"headers":"{}","success":"False","error":"[[quote]<class 'requests.exceptions.ConnectionError'>[quote], '(MaxRetryError(\'HTTPSConnectionPool(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Failed to resolve \\\'sxcontent9668.azureedge.us\\\' ([Errno -2] Name or service not known)[quote]))\'),)', 'HTTPSConnectionPool(host=\'sxcontent9668.azureedge.us\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\'sxcontent9668.azureedge.us\', port=443): Failed to resolve \'sxcontent9668.azureedge.us\' ([Errno -2] Name or service not known)[quote]))']"}
+DATA = <NO DATA>
+END DATA
+
+
+
+URL = https://sxcontent9668.blob.core.usgovcloudapi.net/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796464.429618,"time_2":1797796464.4792306,"status_code":403,"headers":"{'Content-Length': '246', 'Content-Type': 'application/xml', 'Server': 'Microsoft-HTTPAPI/2.0', 'x-ms-request-id': 'a7493d39-d01e-0001-4abb-90e5d2000000', 'Date': 'Sun, 20 Dec 2026 19:54:23 GMT'}","success":"True","error":"[]"}
+DATA = <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthorizationFailure</Code><Message>This request is not authorized to perform this operation.
+RequestId:a7493d39-d01e-0001-4abb-90e5d2000000
+Time:2026-12-20T19:54:24.4720318Z</Message></Error>
+END DATA
+
+
+
+URL = https://content.spacex.com/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796464.4798822,"time_2":1797796464.501776,"status_code":200,"headers":"{'Date': 'Sun, 20 Dec 2026 19:54:24 GMT', 'Content-Type': 'application/json', 'Content-Length': '2', 'Connection': 'keep-alive', 'Content-MD5': 'mZFLkyvTelC5g8XnyQrpOw==', 'Last-Modified': 'Sun, 26 Jul 2026 02:20:47 GMT', 'Accept-Ranges': 'bytes', 'ETag': '[quote]0x8DEEABC80FADD05[quote]', 'Server': 'cloudflare', 'x-ms-request-id': '48dfe03f-801e-009a-3c4d-7724d7000000', 'x-ms-version': '2014-02-14', 'x-ms-lease-status': 'unlocked', 'x-ms-lease-state': 'available', 'x-ms-blob-type': 'BlockBlob', 'Age': '2796282', 'expires': 'Sun, 20 Dec 2026 20:04:24 GMT', 'Cache-Control': 'public, max-age=600', 'cf-cache-status': 'HIT', 'Access-Control-Allow-Origin': '*', 'Content-Security-Policy': [quote]connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;[quote], 'CF-RAY': 'a6d132df1e0da9d6-IAD'}","success":"True","error":"[]"}
+DATA = {}
+END DATA
+
+
+
+
+
+--
+
+URL = https://sxcontent9668.azureedge.us/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796473.502299,"time_2":1797796473.504321,"status_code":-1,"headers":"{}","success":"False","error":"[[quote]<class 'requests.exceptions.ConnectionError'>[quote], '(MaxRetryError(\'HTTPSConnectionPool(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\\\'sxcontent9668.azureedge.us\\\', port=443): Failed to resolve \\\'sxcontent9668.azureedge.us\\\' ([Errno -2] Name or service not known)[quote]))\'),)', 'HTTPSConnectionPool(host=\'sxcontent9668.azureedge.us\', port=443): Max retries exceeded with url: /cms-assets/starship_tracker_public.json (Caused by NameResolutionError([quote]HTTPSConnection(host=\'sxcontent9668.azureedge.us\', port=443): Failed to resolve \'sxcontent9668.azureedge.us\' ([Errno -2] Name or service not known)[quote]))']"}
+DATA = <NO DATA>
+END DATA
+
+
+
+URL = https://sxcontent9668.blob.core.usgovcloudapi.net/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796473.5043323,"time_2":1797796473.540123,"status_code":403,"headers":"{'Content-Length': '246', 'Content-Type': 'application/xml', 'Server': 'Microsoft-HTTPAPI/2.0', 'x-ms-request-id': 'b7b0452c-201e-0083-24bb-90a46c000000', 'Date': 'Sun, 20 Dec 2026 19:54:33 GMT'}","success":"True","error":"[]"}
+DATA = <?xml version="1.0" encoding="utf-8"?><Error><Code>AuthorizationFailure</Code><Message>This request is not authorized to perform this operation.
+RequestId:b7b0452c-201e-0083-24bb-90a46c000000
+Time:2026-12-20T19:54:33.5341989Z</Message></Error>
+END DATA
+
+
+
+URL = https://content.spacex.com/cms-assets/starship_tracker_public.json
+DEBUG = {"time_1":1797796473.540735,"time_2":1797796473.5673292,"status_code":200,"headers":"{'Date': 'Sun, 20 Dec 2026 19:54:33 GMT', 'Content-Type': 'application/json', 'Content-Length': '2', 'Connection': 'keep-alive', 'Content-MD5': 'mZFLkyvTelC5g8XnyQrpOw==', 'Last-Modified': 'Sun, 26 Jul 2026 02:20:47 GMT', 'Accept-Ranges': 'bytes', 'ETag': '[quote]0x8DEEABC80FADD05[quote]', 'Server': 'cloudflare', 'x-ms-request-id': '48dfe03f-801e-009a-3c4d-7724d7000000', 'x-ms-version': '2014-02-14', 'x-ms-lease-status': 'unlocked', 'x-ms-lease-state': 'available', 'x-ms-blob-type': 'BlockBlob', 'Age': '2796291', 'expires': 'Sun, 20 Dec 2026 20:04:33 GMT', 'Cache-Control': 'public, max-age=600', 'cf-cache-status': 'HIT', 'Access-Control-Allow-Origin': '*', 'Content-Security-Policy': [quote]connect-src 'self' https://analytics.strapi.io https://api.github.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; default-src 'self' 'unsafe-inline' blob: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com https://email-signup.spacex-spectrum-poc.workers.dev https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://midsouth-feedback-submission.spacex-spectrum-poc.workers.dev https://arizona-feedback-submission.spacex-spectrum-poc.workers.dev https://louisiana-feedback-submission.spacex-spectrum-poc.workers.dev https://hiring-submission.spacex-spectrum-poc.workers.dev; img-src 'self' blob: data: https://content.spacex.com https://sxcontent9668.azureedge.us https://api.spacex.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://static.cloudflareinsights.com https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://static.cloudflareinsights.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; frame-ancestors 'self' https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; frame-src https: https://content.spacex.com https://sxcontent9668.azureedge.us https://hcaptcha.com https://*.hcaptcha.com https://api.spacex.com https://supplier-lead-submission.spacex-spectrum-poc.workers.dev https://hsf-lead-submission.spacex-spectrum-poc.workers.dev; worker-src blob:; font-src 'self' data:;[quote], 'CF-RAY': 'a6d13317bb68e8aa-IAD'}","success":"True","error":"[]"}
+DATA = {}
+END DATA
+
+
+
+
+
+--
+
+
