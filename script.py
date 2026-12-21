@@ -6,7 +6,7 @@ urls = [
 	"https://content.spacex.com/cms-assets/starship_tracker_public.json"
 ]
 
-tgt = "data/data-flight-16.txt"
+tgt = "data/data-flight-16-2.txt"
 
 run_every = 10.0-1.0	# sec	1
 log_every = 30.0	# sec	3
